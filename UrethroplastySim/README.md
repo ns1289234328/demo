@@ -27,6 +27,14 @@ A browser trainer for open urethral surgery through the perineum: two surgeons, 
 
 Each case can be started at any step. At the end a report scores traction and countertraction, accuracy, tissue care, room for four hands, and flow, step by step.
 
+## New in version 0.8
+
+- Instruments and the needle stay in front of the tissue. They come to rest on what you see, go around it, or pass behind an edge with their tips only.
+- The jaws open only as far as the tissue beside them allows.
+- Forceps take hold where you can see their tips. If the spot rolls out of sight, they let go and take the next one you can see.
+- After each bite the needle turns out of the tissue on the side where there is room for it.
+- Hands come in from their own side and keep clear of each other. A hand that would cover the spot you work on turns to glass.
+
 ## New in version 0.7
 
 - Turn the tips: scissors, forceps, clamps and the needle driver turn around their shaft, as they do when you turn your wrist or roll the rings between your fingers. A and D, the mouse wheel while you hold a button down, the round arrows on the screen, or the cross pad of a controller. The usual grasp is the default, and one press goes back to it.
@@ -75,14 +83,20 @@ Each case can be started at any step. At the end a report scores traction and co
 - The film between urethra, muscle and tunica is drawn as a thin sheet with fine strands, limp when slack, white and flat when tight.
 - While you sew, your left hand turns up the edge next to each bite, unless you are using it yourself.
 
-## What has been tested (version 0.7)
+## What has been tested (version 0.8)
 
 - All five cases and all nine basics and moves play from start to finish with the scripted demo, with no errors, no slack cuts and no tears.
-- The sewing steps were played with a scripted mouse, and some of them with a scripted finger at phone size. A bite aimed at its marks lands within 0.1 to 0.2 mm on average. Aimed 12 pixels off on purpose, it lands about 1 mm off, so the score follows your aim.
-- Getting around the urethra without turning the tips gives a warning first, then a nick.
+- In all of them we measured how far instruments and needle sink into the drawn tissue. Part of the samples more than 4 mm deep, before and after: needle 11% and 0.5%, working ends 14% and 0.5%, shafts 4% and 0.1%, tips 15% and 1.9%. Tips that hold a fold sit 1 to 3 mm inside it, and tips that go around the urethra pass behind it on purpose.
+- Sewing steps in four cases and one drill were played with a scripted mouse, three of them also with a scripted finger at phone size. A bite aimed at its marks lands within 0.2 mm on average.
+- Three dissection steps were played with a scripted mouse: the forceps found a visible hold each time, but many strands were cut slack.
 - Not tested yet: a real phone or tablet, a pen, a game controller, and the two person mode. Please report what you find.
 
-Measured in version 0.5, and not repeated for 0.7:
+Measured in version 0.7, and not repeated for 0.8:
+
+- Aimed 12 pixels off on purpose, a bite lands about 1 mm off, so the score follows your aim.
+- Getting around the urethra without turning the tips gives a warning first, then a nick.
+
+Measured in version 0.5, and not repeated since:
 
 - The bougie, the longer cut and the gauze were also tried with a scripted mouse and a scripted finger at phone size, and with wrong moves on purpose: pushing, forcing the ring, letting go too soon. Each gave its message and its score.
 
