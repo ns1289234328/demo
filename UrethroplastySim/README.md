@@ -13,19 +13,27 @@ A browser trainer for open urethral surgery through the perineum: two surgeons, 
 
 **Basics:** four hands, traction and countertraction, tight quarters.
 
-**Moves:** dorsal midline cut, apical sutures by the clock, running a graft edge, end to end anastomosis.
+**Moves:** setting the needle, getting around the urethra, dorsal midline cut, apical sutures by the clock, running a graft edge, end to end anastomosis.
 
 **Full length cases**
 
 | Case | Stricture | Steps |
 | --- | --- | --- |
 | Dorsal onlay graft | Anterior: bulbar, 3.5 cm | 22 |
-| Excision and primary anastomosis | Anterior: straddle injury, 1 cm complete block | 22 |
+| Excision and primary anastomosis | Anterior: straddle injury, 1 cm complete block | 23 |
 | Posterior dorsal onlay | Posterior: bulbomembranous, after radiation | 20 |
-| Bulb to prostate anastomosis | Posterior: pelvic fracture, 3 cm gap | 30 |
+| Bulb to prostate anastomosis | Posterior: pelvic fracture, 3 cm gap | 31 |
 | Buccal graft harvest | Left cheek | 8 |
 
 Each case can be started at any step. At the end a report scores traction and countertraction, accuracy, tissue care, room for four hands, and flow, step by step.
+
+## New in version 0.7
+
+- Turn the tips: scissors, forceps, clamps and the needle driver turn around their shaft, as they do when you turn your wrist or roll the rings between your fingers. A and D, the mouse wheel while you hold a button down, the round arrows on the screen, or the cross pad of a controller. The usual grasp is the default, and one press goes back to it.
+- New step in two cases, and a drill of its own: get around the urethra. Closed curved scissors slide along the wall behind it, and you turn the curve so it follows. A cross section shows the tips while they are out of sight.
+- Sewing is new. The needle is a real arc: its tip follows your pointer, it goes in where you press, curves through the tissue and comes out where you let go. Every bite shows how many mm it is off its marks, in and out.
+- New drill: set the needle, six bites in six directions. "Four hands" has a short step for turning the tips.
+- The left hand now brings the cut edge next to the graft, so both marks of a bite lie in plain sight. In the end to end anastomosis each suture goes through the two ends one after the other.
 
 ## New in version 0.6
 
@@ -67,13 +75,18 @@ Each case can be started at any step. At the end a report scores traction and co
 - The film between urethra, muscle and tunica is drawn as a thin sheet with fine strands, limp when slack, white and flat when tight.
 - While you sew, your left hand turns up the edge next to each bite, unless you are using it yourself.
 
-## What has been tested (version 0.5)
+## What has been tested (version 0.7)
 
-- All four cases and all seven drills play from start to finish with the scripted demo, with no slack cuts and no tears.
-- The bougie, the longer cut and the gauze were also tried with a scripted mouse and a scripted finger at phone size, and with wrong moves on purpose: pushing, forcing the ring, letting go too soon. Each gave its message and its score.
+- All five cases and all nine basics and moves play from start to finish with the scripted demo, with no errors, no slack cuts and no tears.
+- The sewing steps were played with a scripted mouse, and some of them with a scripted finger at phone size. A bite aimed at its marks lands within 0.1 to 0.2 mm on average. Aimed 12 pixels off on purpose, it lands about 1 mm off, so the score follows your aim.
+- Getting around the urethra without turning the tips gives a warning first, then a nick.
 - Not tested yet: a real phone or tablet, a pen, a game controller, and the two person mode. Please report what you find.
 
-Measured in versions 0.3 and 0.4, and not repeated for 0.5:
+Measured in version 0.5, and not repeated for 0.7:
+
+- The bougie, the longer cut and the gauze were also tried with a scripted mouse and a scripted finger at phone size, and with wrong moves on purpose: pushing, forcing the ring, letting go too soon. Each gave its message and its score.
+
+Measured in versions 0.3 and 0.4, and not repeated since:
 
 - The knife was drawn off the line on purpose: the opening followed it within 0.1 mm along the urethra, the skin and the muscle, and within 0.7 mm across the urethra. Bites placed 1 to 3 mm off their marks were drawn 0.3 mm from the pointer on average, at most 3 mm, where a bite has to stay on the tissue at an edge.
 - The soft sheets lie still when nothing moves them, stay out of the bed, and recover after a hand that jumps at random. Once both edges are sewn, the running stitches close them to within 0.7 mm in both graft cases (up to 3.5 mm in version 0.3).
